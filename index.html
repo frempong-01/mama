@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Someone Special ❤️</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:wght@500&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <audio id="bgMusic" loop>
+        <source src="song.mp3" type="audio/mpeg">
+    </audio>
+
+    <section id="page1" class="section hero-bg">
+        <img src="m1.jpeg" class="profile-pic" alt="Photo">
+        <h1>Hey mama… ❤️</h1>
+        <p>I made something small, just for you.</p>
+        <button onclick="nextPage(1)">Tap to begin</button>
+    </section>
+
+    <section id="page2" class="section hidden">
+        <h2>There’s something irreplaceable about you…</h2>
+        <p>You’ve filled my life with a kind of love and comfort that can never be matched.</p>
+        <p>Your presence is my safe place, your words my encouragement, your heart my home.</p>
+        <p>I just needed you to know how grateful I am for you today and always.</p>
+
+        <button onclick="nextPage(2)">Continue 💖</button>
+    </section>
+
+    <section id="page3" class="section hidden">
+        <h1>❤️</h1>
+        <h2>Everything I am today carries a piece of the love and strength you gave me.</h2>
+        <button onclick="nextPage(3)">A bit closer…</button>
+    </section>
+
+    <section id="page4" class="section hidden">
+        <h1>Happy Valentine’s Day 💘</h1>
+        <p>Thank you for being you.</p>
+        <p>I’m really grateful to have you in my life.</p>
+        <p>I love you soooo much ❤️.</p>
+        <h2 class="niky">- Mama 🤭</h2>
+        <button onclick="nextPage(4)">See one last thing...</button>
+    </section>
+
+    <section id="page5" class="section hidden">
+        
+        <div class="layout-container">
+            
+            <div class="row-top">
+                <img src="m3.jpeg" alt="Pic 1" class="media-item pic-1">
+                <div class="small-heart-text">I &hearts; U</div>
+            </div>
+
+            <div class="row-middle">
+                <video id="finalVideo" class="media-item final-video" loop muted playsinline>
+                    <source src="ouu.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <div class="row-bottom">
+                <div class="big-heart-text">
+                    Love<br>you
+                </div>
+                <img src="a1.jpeg" alt="Pic 2" class="media-item pic-2">
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
